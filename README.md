@@ -42,8 +42,7 @@ This project does not require any external Python packages.
 ```text
 ├── main.py
 ├── README.md
-├── .gitignore
-└── urls.db
+└── database.db
 ```
 
 
